@@ -8,13 +8,13 @@
   "theme_color": "#f8fafc",
   "icons": [
     {
-      "src": "./WBB-Hours-icon-85-192.png",
+      "src": "./WBB-Hours-icon-100-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./WBB-Hours-icon-85-512.png",
+      "src": "./WBB-Hours-icon-100-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
